@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pillow
+scikit-learn 
+pandas
+python-multipart
